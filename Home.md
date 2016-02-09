@@ -15,3 +15,39 @@ The main method of a MicroJava program is always called main(). When a MicroJava
 * There is no garbage collector (allocated objects are only deallocated when the program ends).
 
 * Predeclared procedures are ord, chr, len.
+
+## Syntax
+
+Program 	=	"program" ident {ConstDecl | VarDecl | ClassDecl} 
+		"{" {MethodDecl} "}".
+ConstDecl	=	"final" Type ident "=" (number | charConst) ";".
+VarDecl	=	Type ident {"," ident } ";".
+ClassDecl	=	"class" ident "{" {VarDecl} "}".
+MethodDecl	=	(Type | "void") ident "(" [FormPars] ")" {VarDecl} Block.
+FormPars	=	Type ident  {"," Type ident}.
+Type	=	ident ["[" "]"].
+Block	= "{" {Statement} "}".
+Statement	=	Designator ("=" Expr | "(" [ActPars] ")" | "++" | "--") ";"
+	|	"if" "(" Condition ")" Statement ["else" Statement]
+	|	"while" "(" Condition ")" Statement
+	|	"break" ";"
+	|	"return" [Expr] ";"
+	|	"read" "(" Designator ")" ";"
+	|	"print" "(" Expr ["," number] ")" ";"
+	|	Block
+	|	";".
+ActPars	=	Expr {"," Expr}.
+Condition	=	CondTerm {"||" CondTerm}.
+CondTerm	=	CondFact {"&&" CondFact}.
+CondFact	=	Expr Relop Expr.
+Relop	=	"==" | "!=" | ">" | ">=" | "<" | "<=".
+Expr	=	["-"] Term {Addop Term}.
+Term	=	Factor {Mulop Factor}.
+Factor	=	Designator ["(" [ActPars] ")"]
+	|	number
+	|	charConst
+	|	"new" ident ["[" Expr "]"]
+	|	"(" Expr ")".
+Designator	=	ident {"." ident | "[" Expr "]"}.
+Addop	=	"+" | "-".
+Mulop	=	"*" | "/" | "%".
