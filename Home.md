@@ -88,10 +88,11 @@ if	else	while	read	print	return	break
 void	final	new
 
 
-Operators: 	+	-	*	/	%	++	--
+### Operators: 	+	-	*	/	%	++	--
 	        ==	!=	>	>=	<	<=
 	        &&	||
 	        (	)	[	]	{	} 
 	        =	;	,	.
 
-Comments: 	// to the end of line
+
+### Comments: 	// to the end of line
