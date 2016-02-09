@@ -89,7 +89,7 @@ charConst = "'" char "'".  // including '\r' and '\n'
 
 
 ### Operators: 	
-                +	-	*	/	%	++	--
+              +	-	*	/	%	++	--
 	        ==	!=	>	>=	<	<=
 	        &&	||
 	        (	)	[	]	{	} 
