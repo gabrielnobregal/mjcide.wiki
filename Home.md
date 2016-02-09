@@ -83,9 +83,9 @@ charConst = "'" char "'".  // including '\r' and '\n'
 
 ### Keywords:
  	
-program	class
-if	else	while	read	print	return	break
-void	final	new
+               program	class
+               if	else	while	read	print	return	break
+               void	final	new
 
 
 ### Operators: 	
