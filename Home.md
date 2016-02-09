@@ -88,11 +88,11 @@ charConst = "'" char "'".  // including '\r' and '\n'
 
 
 ### Operators: 	
-                        +	-	*	/	%	++	--
-	                ==	!=	>	>=	<	<=
-	                &&	||
-	                (	)	[	]	{	} 
-	                =	;	,	.
+               +	-	*	/	%	++	--
+	       ==	!=	>	>=	<	<=
+	      &&	||
+	      (	)	[	]	{	} 
+	      =	;	,	.
 
 
 ### Comments: 	// to the end of line
