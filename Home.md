@@ -81,8 +81,7 @@ number    = digit {digit}.
 charConst = "'" char "'".  // including '\r' and '\n'
 
 
-### Keywords:
- 	
+### Keywords: 	
                program	class
                if	else	while	read	print	return	break
                void	final	new
