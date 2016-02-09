@@ -75,10 +75,9 @@ Mulop	=	"*" | "/" | "%".
 ## Lexical structure
 
 ### Terminal classes: 	
-
-ident     = letter {letter | digit | "_"}.
-number    = digit {digit}.
-charConst = "'" char "'".  // including '\r' and '\n'
+                      ident     = letter {letter | digit | "_"}.
+                      number    = digit {digit}.
+                      charConst = "'" char "'".  // including '\r' and '\n'
 
 
 ### Keywords: 	
