@@ -70,3 +70,22 @@ Designator	=	ident {"." ident | "[" Expr "]"}.
 Addop	=	"+" | "-".
 
 Mulop	=	"*" | "/" | "%".
+
+
+## Lexical structure
+
+Terminal classes: 	ident     = letter {letter | digit | "_"}.
+	                number    = digit {digit}.
+	                charConst = "'" char "'".  // including '\r' and '\n'
+
+
+Keywords: 	program	class
+	        if	else	while	read	print	return	break
+	        void	final	new
+Operators: 	+	-	*	/	%	++	--
+	        ==	!=	>	>=	<	<=
+	        &&	||
+	        (	)	[	]	{	} 
+	        =	;	,	.
+
+Comments: 	// to the end of line
